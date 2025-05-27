@@ -58,7 +58,13 @@ this color is multiplied by the texture color
 element will have bloom post-processing applied to it.  
 
 ### swivel:\<axis\>
-axis: `x`, `y`, and `z` are valid.  
+axis format regex: `(?:x(?<x>[+-]?(?:\d+\.\d*|\.\d+|\d+)(?:[eE][+-]?\d+)?[fF]?)?)?(?:y(?<y>[+-]?(?:\d+\.\d*|\.\d+|\d+)(?:[eE][+-]?\d+)?[fF]?)?)?(?:z(?<z>[+-]?(?:\d+\.\d*|\.\d+|\d+)(?:[eE][+-]?\d+)?[fF]?)?)?`  
+examples:  
+- `swivel:x`  
+- `swivel:x.5y`  
+- `swivel:xyz.25`  
+- `swivel:y`  
+
 causes the north side of this element to point towards the camera. only rotates along the specified axis.  
 
 ### shader:\<shader\>:\<args\>
@@ -66,6 +72,10 @@ allows you to specify a pre-defined shader
 
 Currently available:  
 see [shaders](#shaders)
+
+### spin:\<axis\>:\<secondsPerRev\>
+axis: uses same format as swivel  
+secondsPerRev: how many seconds it takes to do 1 revolution  
 
 
 ## Shaders
