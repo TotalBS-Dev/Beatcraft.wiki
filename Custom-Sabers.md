@@ -36,6 +36,13 @@ model element hierarchy
 ![image](https://github.com/user-attachments/assets/2c35af32-5a19-4549-826d-ada04d2424a8)  
 (any invalid attributes in element names are ignored)  
 
+add these to the model json:
+```json
+{
+    "display_name": "Model Name",
+    "authors": ["your name"]
+}
+```
 
 ## Attributes
 
