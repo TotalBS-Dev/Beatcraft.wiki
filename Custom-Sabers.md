@@ -12,6 +12,9 @@
 
 Sabers are made using BlockBench's Java Item/Block format but with specific organization requirements to allow dynamic behaviors per-element.  
 
+It's recommended to start with the template: [template_saber.zip](https://github.com/user-attachments/files/21132942/template_saber.zip)
+
+
 **Things to note**  
 - the core of the saber goes from [8, 0, 8] to [8, 50, 8] with the hilt ending and the blade beginning at y=8.
 - when saving, blockbench will warn you about geometry overflow. just hit "ok" and the model will save just fine.
